@@ -1,0 +1,23 @@
+.env
+*.env
+secrets.yaml
+secrets/
+node_modules/
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.crt
+kubeconfig
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+ENV/
+app/venv/
+
+# Python
+app/__pycache__/
+app/*.pyc
+.pytest_cache/

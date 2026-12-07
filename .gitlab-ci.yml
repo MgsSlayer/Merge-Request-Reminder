@@ -1,0 +1,12 @@
+stages:
+  - remind
+
+remind:
+  stage: remind
+  image: python:3.12-slim
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+  resource_group: mr-reminder
+  script:
+    - pip install --no-cache-dir -r python/requirements.txt
+    - python app/main.py
